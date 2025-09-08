@@ -1,0 +1,70 @@
+{
+  "vehicles": [
+    {
+      "id": 1,
+      "number": "CG10AD0986",
+      "owner": "ARPAN",
+      "type": "SUV"
+    }
+  ],
+  "slots": [
+    {
+      "id": 1,
+      "label": "S-1",
+      "occupiedBy": null
+    },
+    {
+      "id": 2,
+      "label": "S-2",
+      "occupiedBy": null
+    },
+    {
+      "id": 3,
+      "label": "S-3",
+      "occupiedBy": null
+    },
+    {
+      "id": 4,
+      "label": "S-4",
+      "occupiedBy": null
+    },
+    {
+      "id": 5,
+      "label": "S-5",
+      "occupiedBy": null
+    },
+    {
+      "id": 6,
+      "label": "S-6",
+      "occupiedBy": null
+    },
+    {
+      "id": 7,
+      "label": "S-7",
+      "occupiedBy": null
+    },
+    {
+      "id": 8,
+      "label": "S-8",
+      "occupiedBy": null
+    },
+    {
+      "id": 9,
+      "label": "S-9",
+      "occupiedBy": null
+    },
+    {
+      "id": 10,
+      "label": "S-10",
+      "occupiedBy": null
+    }
+  ],
+  "entries": [],
+  "_meta": {
+    "nextIds": {
+      "vehicle": 2,
+      "entry": 1,
+      "slot": 11
+    }
+  }
+}

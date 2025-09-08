@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>View Vehicles</title>
+<script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-100 p-6">
+<h1 class="text-xl font-bold mb-4">🚙 Vehicle List</h1>
+<a href="index.html" class="text-blue-500 underline mb-4 inline-block">🏠 Home</a>
+
+
+<table class="table-auto border-collapse border border-gray-400 w-full bg-white shadow-md">
+<thead>
+<tr class="bg-gray-200">
+<th class="border px-4 py-2">ID</th>
+<th class="border px-4 py-2">Number</th>
+<th class="border px-4 py-2">Owner</th>
+<th class="border px-4 py-2">Type</th>
+</tr>
+</thead>
+<tbody id="vehicleTable"></tbody>
+</table>
+
+
+<script>
+fetch('/api/vehicles')
+.then(res => res.json())
+.then(data => {
+const table = document.getElementById('vehicleTable');
+data.forEach(vehicle => {
+const row = `<tr>
+<td class='border px-4 py-2'>${vehicle.id}</td>
+<td class='border px-4 py-2'>${vehicle.number}</td>
+<td class='border px-4 py-2'>${vehicle.owner}</td>
+<td class='border px-4 py-2'>${vehicle.type}</td>
+</tr>`;
+table.innerHTML += row;
+});
+});
+</script>
+</body>
+</html>
